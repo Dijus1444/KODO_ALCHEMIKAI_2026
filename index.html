@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;800&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" id="announcementBar">
+    <span class="announcement-text">FREE WORLDWIDE SHIPPING DELIVERY OVER $300</span>
+    <button class="announcement-close" onclick="document.getElementById('announcementBar').style.display='none'" aria-label="Close">&#x2715;</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#" class="nav-link">ABOUT</a>
+      <a href="#" class="nav-link">LOOKBOOK</a>
+    </div>
+    <div class="nav-center">
+      <a href="#" class="logo-link">
+        <img src="Logos/Logo.png" alt="Logo" class="logo-img" />
+      </a>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="nav-icon-link" aria-label="Search"><img src="Logos/lookup.png" alt="Search" class="nav-icon" /></a>
+      <a href="#" class="nav-icon-link" aria-label="Account"><img src="Logos/User.png" alt="User" class="nav-icon" /></a>
+      <a href="#" class="nav-icon-link" aria-label="Basket"><img src="Logos/Basket.png" alt="Basket" class="nav-icon" /></a>
+    </div>
+  </nav>
+
+  <!-- CATEGORY BAR -->
+  <div class="category-bar">
+    <a href="#" class="category-link">NEW IN</a>
+    <a href="#" class="category-link">FURNITURES</a>
+    <a href="#" class="category-link">LIGHTS</a>
+    <a href="#" class="category-link">RUGS</a>
+    <a href="#" class="category-link">DECOR</a>
+    <a href="#" class="category-link">ACCESSORIES</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-text">
+      <h1 class="hero-heading">WE OFFERING YOU THE BEST HOME DECOR PRODUCTS &amp; ITEMS FOR A DREAM HOME</h1>
+      <a href="#" class="hero-btn">EXPLORE OUR PRODUCTS</a>
+    </div>
+    <div class="hero-images">
+      <img src="Logos/leftcenterwindow.png" alt="Window small" class="hero-img hero-img--small" />
+      <img src="Logos/rightcenterwindow.png" alt="Window large" class="hero-img hero-img--large" />
+    </div>
+  </section>
+
+  <!-- SECTION: THREE FEATURE CARDS -->
+  <section class="features-section">
+    <div class="feature-card">
+      <span class="feature-label">FIND</span>
+      <h3 class="feature-title">Unique &amp; Modern Products</h3>
+      <p class="feature-desc">A considered line of versatile products designed to work in every room.</p>
+    </div>
+    <div class="feature-divider"></div>
+    <div class="feature-card">
+      <span class="feature-label">BUY</span>
+      <h3 class="feature-title">Expertly Vetted Quality</h3>
+      <p class="feature-desc">Beautiful, durable materials selected for a lower impact and longer lifespan.</p>
+    </div>
+    <div class="feature-divider"></div>
+    <div class="feature-card">
+      <span class="feature-label">COLLECT</span>
+      <h3 class="feature-title">Delivery At Your Door</h3>
+      <p class="feature-desc">Support, guidance, and original content to help you organize with intention.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: NEW ARRIVALS -->
+  <section class="arrivals-section">
+
+    <!-- LEFT info -->
+    <div class="arrivals-info">
+      <div class="arrivals-header">
+        <h2 class="arrivals-title">New Arrivals</h2>
+        <span class="arrivals-count">56</span>
+      </div>
+      <p class="arrivals-desc">We've designed and curated pieces that are a cut above your average home goods, because when you level up your everyday objects, you elevate your daily rituals.</p>
+      <a href="#" class="arrivals-link"><span class="arrivals-link-text">View all</span></a>
+    </div>
+
+    <!-- RIGHT scrollable cards -->
+    <div class="arrivals-scroll-wrapper">
+
+      <div class="arrivals-card">
+        <img src="Logos/sc1.png" alt="Product 1" class="arrivals-img" />
+        <div class="arrivals-label">
+          <span class="product-name">Arm Sofas</span>
+          <span class="product-price">$45.80</span>
+        </div>
+      </div>
+
+      <div class="arrivals-card">
+        <img src="Logos/sc2.png" alt="Product 2" class="arrivals-img" />
+        <div class="arrivals-label">
+          <span class="product-name">Arm Sofas</span>
+          <span class="product-price">$45.80</span>
+        </div>
+      </div>
+
+      <div class="arrivals-card">
+        <img src="Logos/sc3.png" alt="Product 3" class="arrivals-img" />
+        <div class="arrivals-label">
+          <span class="product-name">Arm Sofas</span>
+          <span class="product-price">$45.80</span>
+        </div>
+      </div>
+
+      <div class="arrivals-card arrivals-card--peek">
+        <img src="Logos/sc4.png" alt="Product 4" class="arrivals-img" />
+        <div class="arrivals-label">
+          <span class="product-name">Arm Sofas</span>
+          <span class="product-price">$45.80</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION: SHOP BY CATEGORY -->
+  <section class="shopcat-section">
+
+    <!-- LEFT IMAGE -->
+    <div class="shopcat-img-wrap">
+      <img src="Logos/sxleft.png" alt="Category Left" class="shopcat-img" />
+    </div>
+
+    <!-- CENTER TEXT -->
+    <div class="shopcat-center">
+      <span class="shopcat-eyebrow">SHOP BY CATEGORY</span>
+
+      <a href="#" class="shopcat-item shopcat-item--muted">
+        <span class="shopcat-name">Trendy Sofa Set <span class="shopcat-count" style="color:#A89C93;">(60)</span></span>
+      </a>
+
+      <a href="#" class="shopcat-item shopcat-item--active">
+        <span class="shopcat-name">Minimal &amp; Modern Chairs <span class="shopcat-count" style="color:#000000;">(99)</span></span>
+      </a>
+
+      <a href="#" class="shopcat-item shopcat-item--muted">
+        <span class="shopcat-name">Accessories For Room <span class="shopcat-count" style="color:#A89C93;">(85)</span></span>
+      </a>
+
+      <a href="#" class="shopcat-item shopcat-item--muted">
+        <span class="shopcat-name">Kitchen Items <span class="shopcat-count" style="color:#A89C93;">(85)</span></span>
+      </a>
+
+      <a href="#" class="shopcat-item shopcat-item--muted">
+        <span class="shopcat-name">Outdoor Decor <span class="shopcat-count" style="color:#A89C93;">(85)</span></span>
+      </a>
+
+      <a href="#" class="shopcat-seemore">SEE MORE</a>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="shopcat-img-wrap">
+      <img src="Logos/sxright.png" alt="Category Right" class="shopcat-img" />
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <img src="Logos/Logo.png" alt="Logo" class="footer-logo" />
+        <p class="footer-tagline">Thoughtfully designed pieces for everyday living.</p>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-col-title">EXPLORE</span>
+        <a href="#" class="footer-link">New In</a>
+        <a href="#" class="footer-link">Furnitures</a>
+        <a href="#" class="footer-link">Lights</a>
+        <a href="#" class="footer-link">Rugs</a>
+        <a href="#" class="footer-link">Decor</a>
+        <a href="#" class="footer-link">Accessories</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-col-title">COMPANY</span>
+        <a href="#" class="footer-link">About Us</a>
+        <a href="#" class="footer-link">Lookbook</a>
+        <a href="#" class="footer-link">Careers</a>
+        <a href="#" class="footer-link">Press</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-col-title">SUPPORT</span>
+        <a href="#" class="footer-link">FAQ</a>
+        <a href="#" class="footer-link">Shipping &amp; Returns</a>
+        <a href="#" class="footer-link">Track Order</a>
+        <a href="#" class="footer-link">Contact Us</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#" class="footer-legal-link">Privacy Policy</a>
+        <a href="#" class="footer-legal-link">Terms of Service</a>
+      </div>
+    </div>
+
+  </footer>
+
+</body>
+</html>
